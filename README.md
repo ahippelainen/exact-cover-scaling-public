@@ -2,6 +2,8 @@
 
 Code and certificates for the computations in the paper *Exact covers and the least scaling of contraction proofs of holographic entropy inequalities*. Each script reproduces the numbers of the statements listed next to it; numbers refer to the paper, and Appendix D of the paper describes the computations.
 
+Paper: [hexagon:2612.10273](https://hexagonmath.org/2612.10273)
+
 | Script | Reproduces |
 |---|---|
 | `cover_inequalities.py` | Examples 3.15 and 3.17, (3.16) and (3.18): $C(E,r)$ built from the cover data by (3.3) and (3.4) and equal to the printed $C_2$ ($L=21$, $R=13$) and $C_3$ ($L=27$, $R=14$); (H1)–(H4) of Definition 3.1; the identity (3.8); superbalance; the pieces $T(W)$ and $U_i$ of (3.5) as sums of instances of MMI (Lemma 3.6); the single point $c=\frac12$, $c=\frac13$ of the cover polytope (Figure 1); the word $\hat z$ in the realizable domain and its one-point polytope (3.12), a single point with denominator $2$, $3$ |
